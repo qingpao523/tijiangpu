@@ -1,0 +1,6 @@
+{
+  "name": "一锤四十米：打铁夺首破",
+  "description": "硬核工业抽象打铁与轻联机世界Boss夺首破游戏：一锤变长四十米、炉温暴击锻造、淬火冲星防爆、红字词条洗炼与榜一黄金雕像。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
